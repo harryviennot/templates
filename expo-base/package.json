@@ -1,7 +1,34 @@
 {
-  "name": "cuistudio",
+  "name": "create-expo-base-app",
+  "version": "1.0.1",
+  "description": "A production-ready Expo template with TypeScript, NativeWind, i18n, authentication, and API client",
   "main": "expo-router/entry",
-  "version": "0.1.0",
+  "bin": {
+    "create-expo-base-app": "./bin/create-expo-app.js"
+  },
+  "keywords": [
+    "expo",
+    "react-native",
+    "template",
+    "typescript",
+    "nativewind",
+    "tailwindcss",
+    "expo-router",
+    "authentication",
+    "i18n",
+    "starter",
+    "boilerplate"
+  ],
+  "author": "Harry Viennot harryviennot@epitech.eu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harryviennot/create-expo-base-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/harryviennot/create-expo-base-app/issues"
+  },
+  "homepage": "https://github.com/harryviennot/create-expo-base-app#readme",
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
@@ -59,5 +86,8 @@
     "prettier": "^3.4.2",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
 }

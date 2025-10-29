@@ -1,0 +1,61 @@
+# Don't publish these files to npm
+
+# Development files
+.expo/
+.vscode/
+node_modules/
+dist/
+web-build/
+
+# Generated files
+*.tsbuildinfo
+expo-env.d.ts
+
+# Native folders (users will generate their own)
+/ios
+/android
+
+# Environment files
+.env
+.env*.local
+
+# Debug files
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# Metro
+.metro-health-check*
+
+# Git
+.git/
+.gitignore
+
+# Tests (if any)
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Documentation source files (keep compiled docs)
+docs/
+
+# Lock files (let users manage their own)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# SonarQube
+sonar-project.properties
+.scannerwork/
